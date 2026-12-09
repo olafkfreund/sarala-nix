@@ -27,18 +27,18 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "sarala";
-  version = "1.7.1";
+  version = "1.8.0";
 
   src = fetchFromGitHub {
     owner = "solancer";
     repo = "sarala";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-HCVRcgFMuCDQmfvCkyobVzCHo2SVlchsAP7m2mRWb2A=";
+    hash = "sha256-Hke5+pI4i8NSj3VJIhyKfRA8ajXLvbmxoAJR5HVV1Qw=";
   };
 
   cargoRoot = "src-tauri";
   buildAndTestSubdir = "src-tauri";
-  cargoHash = "sha256-MEltocO3c9/Ooo3bwAAYx3HXzmMVcXDFj4Gr9mo+ORc=";
+  cargoHash = "sha256-rxT3SdHJXgUkJ3gzrSXf0ZKLlX0KfqK0RjZOF+qSqaM=";
 
   pnpmDeps = fetchPnpmDeps {
     inherit (finalAttrs) pname version src;
